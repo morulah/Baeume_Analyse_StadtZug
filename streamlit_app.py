@@ -661,7 +661,8 @@ st.markdown(
 **Institution:** Zürcher Hochschule für Angewandte Wissenschaften (ZHAW)  
 **Departement:** Life Sciences und Facility Management (LSFM)  
 
-Diese Webapplikation ist Bestandteil der **Bachelorarbeit** sowie des  
+Diese Webapplikation ist Bestandteil der **Bachelorarbeit**
+ *Standortgerechte Stadtbäume in der Stadt Zug* sowie des  
 **Semesterprojekts Angewandte Geoinformatik** mit dem Titel:  
 *Analyse und Empfehlung von Stadtbaumarten (Stadt Zug)*
 
